@@ -4,8 +4,8 @@ Donate link: https://woostify.com/contact/
 Tags: elementor, header builder, footer builder, elementor header, sticky menu, elementor sticky, header footer builder
 Requires at least: 5.8
 Requires PHP: 7.2 or higher
-Tested up to: 6.5.3
-Stable tag: 1.4.1
+Tested up to: 7.1.5
+Stable tag: 1.4.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -108,6 +108,10 @@ Learn more about how [Appsero collects and uses this data](https://appsero.com/p
 == Changelog ==
 
 ## Changelog
+= 1.4.2 =
+- Fix _load_textdomain_just_in_time issue
+- Fix security in Mega Menu widget and Menu Verticle widget
+
 = 1.4.1 =
 - Fix optimized DOM in elementor
 
