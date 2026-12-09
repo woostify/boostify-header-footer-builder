@@ -62,7 +62,7 @@ if ( ! class_exists( 'Boostify_Header_Footer_Builder' ) ) {
 		 */
 		public function hooks() {
 			add_action( 'init', array( $this, 'post_types' ) );
-			add_action( 'init', array( $this, 'translate' ) );
+			add_action( 'init', array( $this, 'translate' ), 0 );
 			add_action( 'plugins_loaded', array( $this, 'init' ) );
 			add_action( 'body_class', array( $this, 'body_ver' ) );
 			add_action( 'elementor/editor/wp_head', array( $this, 'enqueue_icon' ) );
@@ -139,7 +139,7 @@ if ( ! class_exists( 'Boostify_Header_Footer_Builder' ) ) {
 			load_plugin_textdomain(
 				'boostify',
 				false,
-				BOOSTIFY_HEADER_FOOTER_PATH . 'languages/'
+				basename( BOOSTIFY_HEADER_FOOTER_PATH ) . '/languages/'
 			);
 		}
 

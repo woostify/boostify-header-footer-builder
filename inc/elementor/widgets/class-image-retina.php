@@ -545,7 +545,7 @@ class Image_Retina extends Base_Widget {
 		$this->add_render_attribute( 'wrapper', 'class', 'boostify-retina-image' );
 
 		?>
-		<div <?php echo esc_attr( $this->get_render_attribute_string( 'wrapper' ) ); ?>>
+		<div <?php $this->print_render_attribute_string( 'wrapper' ); ?>>
 			<?php
 			$size = $settings['retina_image_size'];
 			$demo = '';
